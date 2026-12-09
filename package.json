@@ -1,0 +1,22 @@
+{
+    "name": "Simply-Discord-Bot",
+    "version": "1.0",
+    "private": true,
+    "main": "index.js",
+    "scripts": {
+        "start": "node index.js",
+        "deploy": "node deploy-commands.js",
+        "music-api": "node SongDownloader/Stat.js"
+    },
+    "dependencies": {
+        "@discordjs/voice": "^0.19.2",
+        "@distube/ytdl-core": "^5.2.2",
+        "better-sqlite3": "^13.0.3",
+        "discord.js": "^14.25.1",
+        "dotenv": "^17.2.2",
+        "opusscript": "^0.0.8"
+    },
+    "allowScripts": {
+        "better-sqlite3@13.0.3": true
+    }
+}
